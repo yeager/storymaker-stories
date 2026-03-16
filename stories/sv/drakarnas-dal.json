@@ -1,0 +1,51 @@
+{
+  "id": "drakarnas-dal",
+  "title": "Drakarnas Dal",
+  "description": "Elsa får hjälpa en liten drake att hitta hem och lär sig att mod ibland betyder att vara snäll.",
+  "language": "sv",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "När Elsa vandrar i bergen hör hon ett svagt gråtljud bakom en stor sten. Hon hittar en liten grön drake, inte större än en katt, som har skadat sin vinge. 'Jag heter Puff', säger draken snyftat. 'Jag kan inte flyga hem till Drakarnas dal!'",
+      "choices": [
+        {"text": "Hjälpa Puff med vingen", "emoji": "🩹"},
+        {"text": "Fråga var Drakarnas dal ligger", "emoji": "🗺️"},
+        {"text": "Bära Puff på ryggen", "emoji": "🎒"}
+      ],
+      "keywords": ["drake", "hjälpa", "vinge", "skadat"]
+    },
+    {
+      "text": "Elsa linderar Puffs vinge med löv och bindor honom försiktigt. Puff berättar att han flög för långt från hemma när han letade efter glittriga stenar. 'Mamma säger att stora drakar inte får veta att vi är snälla, för då kommer de att jaga oss', säger Puff rädd.",
+      "choices": [
+        {"text": "Lova att skydda Puff", "emoji": "🛡️"},
+        {"text": "Bygga en gömställe tillsammans", "emoji": "🏠"},
+        {"text": "Hitta en säker väg hem", "emoji": "🛤️"}
+      ],
+      "keywords": ["skydda", "hem", "rädd", "säker"]
+    },
+    {
+      "text": "På vägen mot bergen träffar de en ENORM röd drake som spärrar vägen. 'Vad gör en människounge här?' morrande den stora draken. Elsa blir rädd men står modigt framför Puff. 'Han är min vän och jag hjälper honom hem', säger hon med skälvande röst.",
+      "choices": [
+        {"text": "Förklara att Puff är snäll", "emoji": "💕"},
+        {"text": "Fråga om vägen till dalen", "emoji": "❓"},
+        {"text": "Bjuda draken på stenar som present", "emoji": "💎"}
+      ],
+      "keywords": ["stor", "drake", "mod", "vän"]
+    },
+    {
+      "text": "Den stora draken, som heter Glöd, blir förvånad över Elsas mod. 'Du står upp för din vän trots att du är så liten', säger han imponerat. 'Jag är faktiskt Puffs storebror! Jag har letat överallt!' Det visar sig att Glöd bara låtsas vara elak för att skydda familjen.",
+      "choices": [
+        {"text": "Hjälpa bröderna återförenas", "emoji": "🤗"},
+        {"text": "Följa med hem till drakfamiljen", "emoji": "🏡"},
+        {"text": "Lära sig mer om drakar", "emoji": "📖"}
+      ],
+      "keywords": ["bror", "familj", "skydda", "återförenas"]
+    },
+    {
+      "text": "I Drakarnas dal träffar Elsa hela drakfamiljen - mamma, pappa och många små drakungar. De visar sig vara de vänligaste varelserna som aldrig skulle skada en fluga! Som tack för att hon räddade Puff får Elsa en vacker kristall som alltid kommer att skydda henne. Nu har hon vänner för livet!",
+      "choices": [],
+      "keywords": ["familj", "vänner", "kristall", "skydda"]
+    }
+  ]
+}

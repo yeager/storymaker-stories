@@ -1,0 +1,51 @@
+{
+  "id": "regnbagsbron",
+  "title": "Regnbågsbron",
+  "description": "Ida följer en regnbåge till slutet och upptäcker ett land där färger lever och behöver räddas från grå tristess.",
+  "language": "sv",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Efter en häftig regnskur ser Ida den vackraste regnbågen hon någonsin sett. Den verkar leda rakt ner till marken bakom skogen! Nyfiken följer hon regnbågsbandet och upptäcker att hon kan klättra uppför den som en bro gjord av ljus och färg.",
+      "choices": [
+        {"text": "Klättra upp på regnbågen", "emoji": "🌈"},
+        {"text": "Följa regnbågen längs marken", "emoji": "🚶‍♀️"},
+        {"text": "Springa hem och hämta mamma", "emoji": "🏃‍♀️"}
+      ],
+      "keywords": ["regnbåge", "regn", "klättra", "ljus"]
+    },
+    {
+      "text": "Ida hamnar i Färglandet där allt glittrar i vackra nyanser! Men något är fel - många områden har blivit grå och färglösa. Hon träffar Röd, som är en levande färg som ser ledsen ut. 'Den Grå Dimman håller på att ta över vårt land', säger Röd sorgset.",
+      "choices": [
+        {"text": "Fråga hur man stoppar dimman", "emoji": "❓"},
+        {"text": "Leta reda på andra färger", "emoji": "🎨"},
+        {"text": "Försöka jaga bort dimman själv", "emoji": "💨"}
+      ],
+      "keywords": ["Färglandet", "grå", "dimma", "ledsen"]
+    },
+    {
+      "text": "Ida samlar ihop alla färger som fortfarande är levande: Blå som är lugn, Gul som är glad, Grön som är vis och Orange som är modig. Tillsammans berättar de att den Grå Dimman drivs av tristess och ensamhet. 'Vi måste visa dimman hur vackert det är när alla färger arbetar tillsammans!'",
+      "choices": [
+        {"text": "Måla en enorm regnbåge tillsammans", "emoji": "🎨"},
+        {"text": "Sjunga en färglad sång", "emoji": "🎵"},
+        {"text": "Bjuda in dimman att vara med", "emoji": "🤗"}
+      ],
+      "keywords": ["färger", "tristess", "tillsammans", "vackert"]
+    },
+    {
+      "text": "Färgerna och Ida målar den största, vackraste regnbågen någonsin över hela Färglandet! När den Grå Dimman ser hur vacker värld kan vara när alla färger leker tillsammans börjar den förvandlas. Dimman blir till Silver, den vackraste färgen av alla, som får allt annat att glittra!",
+      "choices": [
+        {"text": "Välkomna Silver till färgfamiljen", "emoji": "✨"},
+        {"text": "Fira med en färgfest", "emoji": "🎉"},
+        {"text": "Måla tillsammans med alla färger", "emoji": "🖌️"}
+      ],
+      "keywords": ["regnbåge", "förvandlas", "Silver", "glittra"]
+    },
+    {
+      "text": "Ida blir hedersmedborgare i Färglandet och får en magisk pensel som alltid målar i hennes favoritfärger. När hon reser hem längs regnbågsbron har hon lärt sig att allt blir vackrare när olika saker arbetar tillsammans, precis som färgerna i en regnbåge. Världen ser lite ljusare ut nu!",
+      "choices": [],
+      "keywords": ["hedersmedborgare", "pensel", "favoritfärger", "ljusare"]
+    }
+  ]
+}

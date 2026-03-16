@@ -1,0 +1,13 @@
+{
+  "id": "naturens-vanner",
+  "title": "Naturens Vänner",
+  "description": "Maja lär sig prata med växter och hjälper dem att blomma när trädgården håller på att dö.",
+  "language": "sv",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {"text": "Maja märker att farmors trädgård håller på att vissna. Alla blommor hänger med huvudet och träden ser ledsna ut. När hon sitter still bland växterna hör hon svaga viskar: 'Hjälp oss, lilla vän...'", "choices": [{"text": "Lyssna på vad växterna säger", "emoji": "👂"}, {"text": "Vattna alla växter", "emoji": "💧"}], "keywords": ["trädgård", "vissna", "växter", "hjälp"]},
+    {"text": "Växterna berättar att jorden har blivit för sur och att de inte kan få näring. Maja lär sig hur man gör kompost och blandar kärleksfullt jord med näringsrika ämnen. Växterna sjunger av glädje när de känner den nya, friska jorden!", "choices": [{"text": "Fortsätt ta hand om trädgården", "emoji": "🌱"}, {"text": "Lära andra barn att prata med växter", "emoji": "👥"}], "keywords": ["sur", "kompost", "näring", "glädje"]},
+    {"text": "Trädgården blommar som aldrig förr! Maja och växterna blir bästa vänner och hon lär sina kompisar att lyssna på naturens viskar. Nu finns det inga döda trädgårdar i hela kvarteret!", "choices": [], "keywords": ["blommar", "vänner", "viskar", "kvarter"]}
+  ]
+}

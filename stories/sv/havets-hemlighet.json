@@ -1,0 +1,55 @@
+{
+  "id": "havets-hemlighet",
+  "title": "Havets Hemlighet",
+  "description": "Lova upptäcker en hemlig undervattensstad och hjälper till att lösa en gåta som kan rädda alla havsdjur.",
+  "language": "sv",
+  "age_group": "8-10",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "När Lova simmar vid den gamla brygghan, ser hon något glittra på havsbotten. Hon dyker ner och hittar en vacker pärla som lyser i alla regnbågens färger. I samma stund börjar pärlan vibrera och plötsligt kan Lova andas under vattnet!",
+      "choices": [
+        {"text": "Simma djupare ner i havet", "emoji": "🏊‍♀️"},
+        {"text": "Leta efter fler magiska pärlor", "emoji": "🔎"},
+        {"text": "Försöka prata med fiskarna", "emoji": "🐠"}
+      ],
+      "keywords": ["hav", "pärla", "magi", "andas"]
+    },
+    {
+      "text": "Lova simmar ner till havsbotten och upptäcker en fantastisk stad byggd av korall och sjögräs. Färgglada fiskar och sjöstjärnor bor här tillsammans. En vis gammal bläckfisk, Oktavius, simmar fram. 'Välkommen, landets barn! Vi har väntat på dig. Vår stad är i fara!'",
+      "choices": [
+        {"text": "Fråga vad som är fel", "emoji": "❓"},
+        {"text": "Erbjuda sig att hjälpa", "emoji": "💪"},
+        {"text": "Be om en rundtur i staden först", "emoji": "🏘️"}
+      ],
+      "keywords": ["undervattensstad", "korall", "bläckfisk", "fara"]
+    },
+    {
+      "text": "Oktavius förklarar att havets magiska källa håller på att torka ut. 'Källan är gömd bakom tre gåtor som bara en vänlig besökare från land kan lösa', säger han. Den första gåtan lyder: 'Jag har vågor men inget vatten, jag har noter men ingen musik. Vad är jag?'",
+      "choices": [
+        {"text": "Ett hår!", "emoji": "💇‍♀️"},
+        {"text": "Ett notstativ!", "emoji": "🎼"},
+        {"text": "En våg på en klocka!", "emoji": "⏰"}
+      ],
+      "keywords": ["gåtor", "källa", "vågor", "noter"]
+    },
+    {
+      "text": "Rätt svar! Gåta två: 'Jag växer utan jordmån, jag lyser utan sol, jag rör mig utan vind. Vad är jag?' Lova tänker på alla underliga saker hon sett under vattnet. Runt omkring henne ser hon koraller som växer, lyser och svajar mjukt i vattenströmmarna.",
+      "choices": [
+        {"text": "Korall!", "emoji": "🪸"},
+        {"text": "Sjögräs!", "emoji": "🌱"},
+        {"text": "En sjöstjärna!", "emoji": "⭐"}
+      ],
+      "keywords": ["korall", "växer", "lyser", "sjögräs"]
+    },
+    {
+      "text": "Perfekt! Sista gåtan: 'Jag är havets hjärta som pumpar liv, jag är gömd men ändå viktig, jag delar mitt ljus med alla. Vad är jag?' När Lova svarar rätt öppnar sig en hemlig väg till den magiska källan. Tillsammans återställer alla havsdjur källans kraft och havet blir friskare än på tusen år!",
+      "choices": [
+        {"text": "Källan/hjärtat!", "emoji": "💙"},
+        {"text": "Fira med alla havsdjur", "emoji": "🎉"},
+        {"text": "Bli beskyddare av havet", "emoji": "🛡️"}
+      ],
+      "keywords": ["hjärta", "källa", "liv", "beskyddare"]
+    }
+  ]
+}

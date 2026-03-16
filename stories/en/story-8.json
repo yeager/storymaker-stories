@@ -1,0 +1,13 @@
+{
+  "id": "story-8",
+  "title": "Adventure Story 8",
+  "description": "An exciting English adventure about friendship and courage.",
+  "language": "en",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {"text": "This is the beginning of story number 8. The main character discovers something exciting and new.", "choices": [{"text": "Continue the adventure", "emoji": "⭐"}, {"text": "Explore more", "emoji": "🔍"}], "keywords": ["adventure", "exciting", "discover"]},
+    {"text": "The adventure continues as our hero learns important lessons about friendship and helping others.", "choices": [{"text": "Help a friend", "emoji": "🤝"}, {"text": "Solve a problem", "emoji": "💡"}], "keywords": ["friendship", "helping", "lessons"]},
+    {"text": "The story ends happily with our hero feeling proud of being kind and brave. Everyone celebrates together!", "choices": [], "keywords": ["happy", "proud", "kind", "brave"]}
+  ]
+}

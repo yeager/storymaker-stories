@@ -1,0 +1,51 @@
+{
+  "id": "husets-hemlighet",
+  "title": "Husets Hemlighet",
+  "description": "Julia upptäcker att hennes nya hus är fullt av vänliga spöken som bara vill ha någon att leka med.",
+  "language": "sv",
+  "age_group": "7-9",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Julia och hennes familj har flyttat till ett gammalt hus som knarrar och piper. Första natten hör Julia konstiga ljud och ser skuggor som rör sig. Men istället för att bli rädd blir hon nyfiken. 'Hallå? Är det någon där?' viskar hon i mörkret.",
+      "choices": [
+        {"text": "Gå och undersöka ljuden", "emoji": "🔍"},
+        {"text": "Tända en ficklampa", "emoji": "🔦"},
+        {"text": "Prata högt så vem som helst kan höra", "emoji": "🗣️"}
+      ],
+      "keywords": ["hus", "ljud", "skuggor", "nyfiken"]
+    },
+    {
+      "text": "En genomskinlig pojke dyker upp! 'Jag heter Gustav och jag har bott här i hundra år', säger han vänligt. 'Vi är inte läskiga spöken - vi är bara ensamma. Det har inte bott barn här på så länge!' Snart träffar Julia hela spökfamiljen som bara vill ha vänner.",
+      "choices": [
+        {"text": "Säga att du vill vara vän", "emoji": "👋"},
+        {"text": "Fråga vad de gillar att leka", "emoji": "🎮"},
+        {"text": "Berätta om dig själv", "emoji": "💭"}
+      ],
+      "keywords": ["spöke", "Gustav", "ensamma", "vänner"]
+    },
+    {
+      "text": "Spökfamiljen visar Julia alla hemliga gångar och dolda rum i huset! De kan gå genom väggar och flyga, men längtar efter att leka riktiga lekar. Julia lär dem att spela kort, rita bilder och till och med dansa - även om spöken inte kan röra saker de har jättekul!",
+      "choices": [
+        {"text": "Hitta på nya lekar som passar spöken", "emoji": "💡"},
+        {"text": "Låta spökarna hjälpa dig med saker", "emoji": "🤝"},
+        {"text": "Berätta för föräldrarna om spökarna", "emoji": "👨‍👩‍👧‍👦"}
+      ],
+      "keywords": ["hemliga", "gångar", "lekar", "dansa"]
+    },
+    {
+      "text": "Julia bestämmer sig för att berätta för sina föräldrar. Först tror de att hon har levande fantasi, men när spökarna hjälper till att hitta mammas försvunna ringar och pappas bilnycklar blir de övertygade! Familjen inser att de har de bästa hushjälparna någonsin.",
+      "choices": [
+        {"text": "Göra spökarna till del av familjen", "emoji": "👨‍👩‍👧‍👦"},
+        {"text": "Ha spökfest varje helg", "emoji": "🎉"},
+        {"text": "Hjälpa andra spöken hitta hem", "emoji": "🏠"}
+      ],
+      "keywords": ["föräldrar", "fantasi", "hjälpa", "övertygade"]
+    },
+    {
+      "text": "Nu bor Julias familj och spökfamiljen tillsammans i det gamla huset som aldrig mer känns läskigt eller ensamt. Gustav och Julia blir bästa vänner och spökfamiljen hjälper till med allt från att hitta saker till att skrämma bort inbrottstjuvar! Det bästa av allt är att ingen är ensam längre.",
+      "choices": [],
+      "keywords": ["tillsammans", "ensam", "bästa", "vänner"]
+    }
+  ]
+}

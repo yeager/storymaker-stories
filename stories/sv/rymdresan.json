@@ -1,0 +1,51 @@
+{
+  "id": "rymdresan",
+  "title": "Rymdresan till Månen",
+  "description": "Alex bygger en raket och flyger till månen där han träffar månkaniner och hjälper till att rädda deras hemstad.",
+  "language": "sv",
+  "age_group": "7-9",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Alex har alltid drömt om att resa till rymden. I sin trädgård bygger han en raket av kartonger, silverpapper och sin mammas gamla dammsugare som motor. När han sätter på hjälmen och trycker på den röda knappen händer något otroligt - raketen lyfter verkligen!",
+      "choices": [
+        {"text": "Sikta mot månen", "emoji": "🌙"},
+        {"text": "Flyga till Mars", "emoji": "🔴"},
+        {"text": "Utforska runt jorden först", "emoji": "🌍"}
+      ],
+      "keywords": ["rymd", "raket", "dröm", "flyga"]
+    },
+    {
+      "text": "Raketen zoomar genom rymden och Alex ser stjärnor som glittrar som diamanter. Efter en spännande resa landar han mjukt på månen. Till sin förvåning ser han små fotspår i måndammet! Han följer spåren och hittar en dold stad full av vänliga månkaniner som bor i kristallgrottor.",
+      "choices": [
+        {"text": "Säga hej till månikninerna", "emoji": "👋"},
+        {"text": "Undersöka kristallgrottorna", "emoji": "💎"},
+        {"text": "Fråga om de behöver hjälp", "emoji": "🤲"}
+      ],
+      "keywords": ["måne", "kaniner", "kristall", "grottor"]
+    },
+    {
+      "text": "Månkaninernas ledare, Stella, berättar att deras ljuskristaller håller på att släcka. 'Utan ljuset kan vi inte odla vår mat eller värma våra hem', säger hon sorget. Alex minns att han sett blinkande stjärnstoft på vägen hit. Kanske det kan hjälpa månikninerna!",
+      "choices": [
+        {"text": "Flyga och samla stjärnstoft", "emoji": "⭐"},
+        {"text": "Leta efter ljuskristaller på månen", "emoji": "🔦"},
+        {"text": "Fråga hur kristallerna fungerar", "emoji": "🤔"}
+      ],
+      "keywords": ["ljus", "kristaller", "stjärnstoft", "hjälp"]
+    },
+    {
+      "text": "Alex och månkaninerna arbetar tillsammans för att samla det glittrande stjärnstovet. De strör det över de slocknade kristallerna och något magiskt händer - kristallerna börjar lysa starkare än någonsin! Hela månstaden badar i vackert, varmt ljus och alla månkaniner jublar av glädje.",
+      "choices": [
+        {"text": "Fira med månsalta och månkakor", "emoji": "🎂"},
+        {"text": "Lära sig mer om månkulturen", "emoji": "📚"},
+        {"text": "Föreslå att bli brevvänner", "emoji": "💌"}
+      ],
+      "keywords": ["samarbete", "magi", "ljus", "glädje"]
+    },
+    {
+      "text": "Som tack för hjälpen ger Stella Alex en liten ljuskristall som minne. 'Nu kan du alltid hitta tillbaka till oss', säger hon. Alex flyger hem i sin raket med hjärtat fullt av lycka. När han visar kristallen för mamma och pappa berättar han om det fantastiska äventyret, och kristallen blinkar som för att säga att det var sant!",
+      "choices": [],
+      "keywords": ["minne", "kristall", "hem", "berättelse"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "hemliga-klubben",
+  "title": "Den Hemliga Klubben",
+  "description": "Lisa startar en hemlig klubb för att hjälpa klasskompisar med problem utan att någon märker det.",
+  "language": "sv",
+  "age_group": "8-10",
+  "author": "StoryMaker",
+  "chapters": [
+    {"text": "Lisa märker att många i klassen har problem men är för blyga för att be om hjälp. Hon startar 'Hemliga Hjälparna' - en klubb som löser andras problem i det tysta utan att avslöja sig.", "choices": [{"text": "Rekrytera fler hemliga hjälpare", "emoji": "🕵️"}, {"text": "Påbörja det första uppdraget", "emoji": "🎯"}], "keywords": ["blyga", "hjälp", "hemliga", "problem"]},
+    {"text": "Klubben hjälper den ensamma nya eleven att hitta vänner, räddar den försvunna katten och fixar den trasiga cykeln - allt utan att någon vet vem som gjorde det. Hela klassen blir gladare och snällare!", "choices": [{"text": "Avslöja klubbens hemlighet", "emoji": "🗣️"}, {"text": "Fortsätta vara hemlig", "emoji": "🤫"}], "keywords": ["ensamma", "katt", "cykel", "gladare"]},
+    {"text": "Till slut avslöjar Lisa hemligheten och alla i klassen vill vara Hemliga Hjälpare! De lär sig att små vänliga handlingar kan göra stor skillnad och att hjälpa andra gör en själv lycklig.", "choices": [], "keywords": ["avslöjar", "handlingar", "skillnad", "lycklig"]}
+  ]
+}

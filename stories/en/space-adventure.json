@@ -1,0 +1,42 @@
+{
+  "id": "space-adventure",
+  "title": "The Great Space Adventure",
+  "description": "Alex builds a rocket and travels to the moon where he meets moon rabbits and helps save their city.",
+  "language": "en",
+  "age_group": "7-9",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Alex had always dreamed of traveling to space. In his backyard, he built a rocket from cardboard boxes, silver foil, and his mom's old vacuum cleaner as the engine. When he put on his helmet and pressed the red button, something incredible happened - the rocket actually lifted off!",
+      "choices": [
+        {"text": "Aim for the moon", "emoji": "🌙"},
+        {"text": "Fly to Mars", "emoji": "🔴"},
+        {"text": "Explore around Earth first", "emoji": "🌍"}
+      ],
+      "keywords": ["space", "rocket", "dream", "fly"]
+    },
+    {
+      "text": "The rocket zoomed through space and Alex saw stars glittering like diamonds. After an exciting journey, he landed softly on the moon. To his surprise, he saw small footprints in the moon dust! He followed the tracks and found a hidden city full of friendly moon rabbits living in crystal caves.",
+      "choices": [
+        {"text": "Say hello to the moon rabbits", "emoji": "👋"},
+        {"text": "Explore the crystal caves", "emoji": "💎"},
+        {"text": "Ask if they need help", "emoji": "🤲"}
+      ],
+      "keywords": ["moon", "rabbits", "crystal", "caves"]
+    },
+    {
+      "text": "Alex and the moon rabbits worked together to collect the glittering stardust. They sprinkled it over the darkened crystals and something magical happened - the crystals began glowing brighter than ever! The entire moon city was bathed in beautiful, warm light and all the moon rabbits cheered with joy.",
+      "choices": [
+        {"text": "Celebrate with moon salad and moon cakes", "emoji": "🎂"},
+        {"text": "Learn more about moon culture", "emoji": "📚"},
+        {"text": "Suggest becoming pen pals", "emoji": "💌"}
+      ],
+      "keywords": ["cooperation", "magic", "light", "joy"]
+    },
+    {
+      "text": "As thanks for his help, Stella gave Alex a small light crystal as a keepsake. 'Now you can always find your way back to us,' she said. Alex flew home in his rocket with his heart full of happiness. When he showed the crystal to mom and dad and told them about the fantastic adventure, the crystal blinked as if to say it was all true!",
+      "choices": [],
+      "keywords": ["keepsake", "crystal", "home", "story"]
+    }
+  ]
+}

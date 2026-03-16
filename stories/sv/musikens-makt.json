@@ -1,0 +1,51 @@
+{
+  "id": "musikens-makt",
+  "title": "Musikens Makt",
+  "description": "Oskar upptäcker att hans fiol har magiska krafter och kan hela sorg med vackra melodier.",
+  "language": "sv",
+  "age_group": "9-11",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Oskar har alltid tyckt att han spelar fiol dåligt. Men när han hittar en gammal fiol på vinden och börjar spela, händer något märkligt. Alla växter i rummet börjar blomma och fåglarna utanför fönstret börjar sjunga med! 'Detta måste vara en magisk fiol', tänker Oskar förvånat.",
+      "choices": [
+        {"text": "Testa spela utomhus", "emoji": "🌻"},
+        {"text": "Spela för familjen", "emoji": "👨‍👩‍👧‍👦"},
+        {"text": "Undersöka fiolen noga", "emoji": "🔍"}
+      ],
+      "keywords": ["fiol", "musik", "magi", "blomma"]
+    },
+    {
+      "text": "Oskar går ut i trädgården och spelar en glad melodi. Omedelbart börjar alla blommor blomma och träden får nya gröna löv fast det är höst! Grannen fru Ström, som alltid varit sur och ensam, hör musiken och börjar gråta - men det är glädjetårar. 'Jag har inte känt sådan glädje på år', säger hon.",
+      "choices": [
+        {"text": "Spela mer för fru Ström", "emoji": "🎵"},
+        {"text": "Fråga om hon vill lära sig", "emoji": "🎻"},
+        {"text": "Bjuda in henne på te", "emoji": "🫖"}
+      ],
+      "keywords": ["glädje", "grannen", "blommor", "tårar"]
+    },
+    {
+      "text": "Fru Ström berättar att hon förlorade sin man förra året och slutade att lyssna på musik eftersom det gjorde henne för ledsen. Men Oskars musik påminde henne om all kärlek hon känt. 'Musik kan hela hjärtan', viskar hon. Oskar förstår att hans gåva är att hjälpa människor må bättre.",
+      "choices": [
+        {"text": "Lova att komma och spela ofta", "emoji": "🤝"},
+        {"text": "Starta en musikgrupp i kvarteret", "emoji": "🎶"},
+        {"text": "Lära fru Ström att spela också", "emoji": "🎹"}
+      ],
+      "keywords": ["sorg", "hela", "hjärta", "hjälpa"]
+    },
+    {
+      "text": "Oskar bestämmer sig för att starta 'Kvarteret Musiker' där alla grannar träffas och spelar tillsammans. Även de som aldrig spelat förut får låna instrument och lära sig. Den suraste grannen börjar humma, den blyga flickan vågar sjunga och den gamla hunden tjuter med i ton!",
+      "choices": [
+        {"text": "Arrangera en stor konsert", "emoji": "🎪"},
+        {"text": "Spela på sjukhus och ålderdomshem", "emoji": "🏥"},
+        {"text": "Lära barn att spela magiska melodier", "emoji": "👶"}
+      ],
+      "keywords": ["tillsammans", "lära", "grannar", "musik"]
+    },
+    {
+      "text": "Kvarterets första konsert blir en magisk kväll! Alla spelar tillsammans under stjärnorna och publiken består av familjer från hela staden. Oskars mamma gråter av stolthet när hon ser hur hennes son förvandlat hela grannskap med musikens makt. Den magiska fiolen glittrar i månljuset som för att säga 'väl gjort!'",
+      "choices": [],
+      "keywords": ["konsert", "stolthet", "förvandla", "makt"]
+    }
+  ]
+}

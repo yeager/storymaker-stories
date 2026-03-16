@@ -1,0 +1,51 @@
+{
+  "id": "tidsresenaren",
+  "title": "Tidsresenären",
+  "description": "Felix hittar en magisk klocka som kan resa genom tiden och använder den för att hjälpa människor genom historien.",
+  "language": "sv",
+  "age_group": "9-11",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Felix hittar en konstig gammal fickur på loppmarknaden. När han vrider på ratten händer något otroligt - världen snurrar runt och plötsligt står han på en medeltida marknad! 'Jag har rest tillbaka i tiden!', tänker Felix förvånat medan han tittar på riddare och kungar.",
+      "choices": [
+        {"text": "Utforska medeltidens värld", "emoji": "🏰"},
+        {"text": "Försöka resa tillbaka hem", "emoji": "⏰"},
+        {"text": "Hjälpa folk du ser i problem", "emoji": "🤝"}
+      ],
+      "keywords": ["fickur", "medeltid", "marknad", "riddare"]
+    },
+    {
+      "text": "Felix ser en ung flicka som gråter för att hennes familjs bröd har blivit stulet av tjuvar. Med hjälp av sin moderna kunskap hjälper han bonden att bygga bättre låsdon och organisera byns försvar. Flickan ler och tackar den 'märklige pojken med konstiga kläder'.",
+      "choices": [
+        {"text": "Resa till en annan tidsperiod", "emoji": "⏳"},
+        {"text": "Stanna och hjälpa mer i byn", "emoji": "🏘️"},
+        {"text": "Lära sig mer om medeltidens liv", "emoji": "📚"}
+      ],
+      "keywords": ["flicka", "bröd", "tjuvar", "by"]
+    },
+    {
+      "text": "Felix reser till forntiden och träffar en högling som kämpar för att upptäcka eld. Felix hjälper honom förstå hur gnistor fungerar och tillsammans tänder de den första elden! Senare reser han till framtiden och hjälper en ensam robot att förstå känslor genom att lära den om vänskap.",
+      "choices": [
+        {"text": "Fortsätta hjälpa genom alla tider", "emoji": "🌍"},
+        {"text": "Samla kunskap från olika epoker", "emoji": "🧠"},
+        {"text": "Försöka påverka historiens gång", "emoji": "📜"}
+      ],
+      "keywords": ["högling", "eld", "robot", "känslor"]
+    },
+    {
+      "text": "Felix inser att han kan göra stor skillnad genom historien! Han hjälper vikingar att navigera säkrare, lär egyptiska barn matematik och visar för renässanskonstnärer nya tekniker. Men han är alltid försiktig att inte förändra historien för mycket - bara hjälpa människor att vara snällare mot varandra.",
+      "choices": [
+        {"text": "Resa hem med all kunskap du lärt dig", "emoji": "🏠"},
+        {"text": "Besöka din egen framtid", "emoji": "🔮"},
+        {"text": "Hitta andra tidsresenärer", "emoji": "👥"}
+      ],
+      "keywords": ["vikingar", "egyptiska", "renässans", "snällare"]
+    },
+    {
+      "text": "När Felix äntligen reser hem till sin egen tid har han lärt sig att varje tidsperiod har sina egna problem, men att kärlek och vänlighet alltid är lösningen. Han gömmer fickuret säkert men vet att han när som helst kan användas det för att sprida glädje genom tiden. Hans äventyr har gjort honom klokare och snällare.",
+      "choices": [],
+      "keywords": ["hem", "kärlek", "vänlighet", "klokare"]
+    }
+  ]
+}

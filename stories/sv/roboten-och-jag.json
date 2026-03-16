@@ -1,0 +1,13 @@
+{
+  "id": "roboten-och-jag",
+  "title": "Roboten och Jag",
+  "description": "Sam bygger en robot som blir hans bästa vän och hjälper honom att bli modigare.",
+  "language": "sv",
+  "age_group": "8-10",
+  "author": "StoryMaker",
+  "chapters": [
+    {"text": "Sam är jättebra på att bygga saker men för blyg för att visa dem för andra. När han bygger roboten BOLT blir de bästa vänner. BOLT uppmuntrar Sam att vara stolt över sina skapelser.", "choices": [{"text": "Visa BOLT för klasskompisarna", "emoji": "🤖"}, {"text": "Bygga fler robotar tillsammans", "emoji": "⚙️"}], "keywords": ["bygga", "blyg", "BOLT", "skapelser"]},
+    {"text": "Med BOLTs hjälp vågar Sam anmäla sig till skolans uppfinnartävling. Tillsammans bygger de en robot som hjälper äldre människor med vardagsuppgifter. Även om de inte vinner första pris får de alla hjärtans pris!", "choices": [{"text": "Starta en robotklubb på skolan", "emoji": "🏫"}, {"text": "Hjälpa andra bygga robotar", "emoji": "👥"}], "keywords": ["tävling", "äldre", "vardagsuppgifter", "hjärtans"]},
+    {"text": "Sam och BOLT blir kända för sina hjälpsamma robotar. Sam lär sig att det bästa med att bygga saker är att dela dem med andra och se hur de kan göra livet bättre för människor.", "choices": [], "keywords": ["kända", "hjälpsamma", "dela", "bättre"]}
+  ]
+}

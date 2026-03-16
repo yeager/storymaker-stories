@@ -1,0 +1,51 @@
+{
+  "id": "den-magiska-skogen",
+  "title": "Den Magiska Skogen",
+  "description": "Följ Maja på ett äventyr i en förtrollad skog där träd kan prata och djur bär magiska krafter.",
+  "language": "sv",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Maja går för första gången ensam genom den gamla skogen bakom farmor och farfars hus. Plötsligt hör hon en röst som säger: 'Välkommen till den magiska skogen, lilla Maja!' Hon tittar runt men ser ingen. Då märker hon att det är den stora eken som pratar!",
+      "choices": [
+        {"text": "Prata med eken", "emoji": "🌳"},
+        {"text": "Spring hem till farmor", "emoji": "🏃‍♀️"},
+        {"text": "Leta efter andra pratande träd", "emoji": "🔍"}
+      ],
+      "keywords": ["skog", "träd", "magi", "äventyr"]
+    },
+    {
+      "text": "Eken berättar att skogen är full av vänliga djur med speciella krafter. 'Men var försiktig', varnar eken, 'den onda räven Rask försöker stjäla vår magi!' Just då hoppar en gullig kanin fram. 'Jag är Hoppe och jag kan hoppa över trädtopparna! Vill du hjälpa oss stoppa Rask?'",
+      "choices": [
+        {"text": "Hjälpa Hoppe och djuren", "emoji": "🐰"},
+        {"text": "Fråga vad som kommer hända", "emoji": "❓"},
+        {"text": "Säga att du är för liten för äventyr", "emoji": "😰"}
+      ],
+      "keywords": ["djur", "kanin", "hjälpa", "räv"]
+    },
+    {
+      "text": "Hoppe leder Maja djupare in i skogen där de träffar Viska ugglan som kan se framtiden. 'Rask planerar att stjäla månstenen ikväll!' viskar Viska. 'Utan månstenen förlorar alla djur sina magiska krafter för alltid!' Månen börjar just gå upp över trädtopparna.",
+      "choices": [
+        {"text": "Rusa till månstenen genast", "emoji": "🌙"},
+        {"text": "Samla fler djurvänner först", "emoji": "🦌"},
+        {"text": "Gömma sig och spionera på Rask", "emoji": "👀"}
+      ],
+      "keywords": ["uggla", "månsten", "framtid", "plan"]
+    },
+    {
+      "text": "Tillsammans med alla skogens djur omringar de den hemliga gläntan där månstenen lyser. Rask räven står redan där med en magisk påse. Men när han ser alla djur och Maja säger han förvånat: 'Jag ville bara ha lite magi så djuren skulle leka med mig också...' Maja förstår att Rask bara varit ensam.",
+      "choices": [
+        {"text": "Bjuda in Rask att vara vän med alla", "emoji": "🤝"},
+        {"text": "Dela månstenmagi med alla djur", "emoji": "✨"},
+        {"text": "Arrangera en skogsfest för alla", "emoji": "🎉"}
+      ],
+      "keywords": ["vänskap", "ensamhet", "dela", "förstå"]
+    },
+    {
+      "text": "Natten slutar med den bästa skogsfesten någonsin! Alla djur dansar i månljuset och Rask blir den bästa vännen av alla. Månstenen lyser extra starkt som tack för att Maja lärt alla om vänskap. När Maja går hem lovar hon att komma tillbaka imorgon, och skogen viskar 'Tack, lilla vän!'",
+      "choices": [],
+      "keywords": ["fest", "vänskap", "dans", "lycka"]
+    }
+  ]
+}

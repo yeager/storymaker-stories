@@ -1,0 +1,51 @@
+{
+  "id": "sagolandet",
+  "title": "Resan till Sagolandet",
+  "description": "Astrid hamnar i en värld där alla hennes favoritkaraktärer från böcker lever och behöver hennes hjälp.",
+  "language": "sv",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Astrid älskar att läsa så mycket att hon somnar med en bok i händerna varje kväll. En natt vaknar hon i en märklig värld där hon träffar Rödluvan, Tre små Grisar och till och med Pippi Långstrump! 'Välkommen till Sagolandet!' säger Pippi. 'Vi behöver din hjälp!'",
+      "choices": [
+        {"text": "Fråga vad som har hänt", "emoji": "❓"},
+        {"text": "Utforska sagolandet först", "emoji": "🗺️"},
+        {"text": "Träffa fler sagokaraktärer", "emoji": "👥"}
+      ],
+      "keywords": ["sagor", "karaktärer", "Pippi", "hjälp"]
+    },
+    {
+      "text": "Pippi förklarar att Onda Häxan har stulit alla lyckliga slut från sagorna! Nu slutar Askungen aldrig komma till balen, Snövit vaknar aldrig upp och de tre små grisarna bygger hus som alltid blåser bort. 'Bara någon som älskar sagor lika mycket som du kan stoppa henne!'",
+      "choices": [
+        {"text": "Ge sig av för att hitta häxan", "emoji": "🧙‍♀️"},
+        {"text": "Samla alla sagohjältar först", "emoji": "🦸‍♀️"},
+        {"text": "Leta efter de stulna lycka slutna", "emoji": "🔍"}
+      ],
+      "keywords": ["häxa", "lyckliga", "slut", "älskar"]
+    },
+    {
+      "text": "Astrid och hennes sagovänner går till häxans mörka slott där hon förvarar alla lyckliga slut i magiska glasburkar. Men häxan ställer en utmaning: 'Om du kan berätta slutet på tre sagor utan att titta i burkarna, ska jag ge tillbaka allt. Men om du misslyckas blir du kvar här för alltid!'",
+      "choices": [
+        {"text": "Acceptera utmaningen", "emoji": "💪"},
+        {"text": "Be om hjälp från sagovännerna", "emoji": "🤝"},
+        {"text": "Försöka smyga och stjäla burkarna", "emoji": "🕵️‍♀️"}
+      ],
+      "keywords": ["slott", "utmaning", "berätta", "burkar"]
+    },
+    {
+      "text": "Astrid berättar de lyckliga sluten perfekt - för hon har läst sagorna hundra gånger! När hon avslutar den tredje sagan spricker burkarna och alla lyckliga slut flyger tillbaka till sina rätta sagor. Häxan blir så förvånad över Astrids kärlek till berättelser att hon lovar att sluta vara ond.",
+      "choices": [
+        {"text": "Bjuda in häxan att läsa med dig", "emoji": "📚"},
+        {"text": "Hjälpa häxan hitta sina egna favoritböcker", "emoji": "💕"},
+        {"text": "Fira med alla sagokaraktärer", "emoji": "🎉"}
+      ],
+      "keywords": ["perfekt", "flyger", "kärlek", "berättelser"]
+    },
+    {
+      "text": "Astrid vaknar i sin egen säng med boken fortfarande i händerna, men på nattduksbordet ligger en liten magisk penna som är en present från Sagolandet. Nu när hon skriver egna berättelser blir de levande på pappret! Hon har lärt sig att kärlek till böcker är den starkaste magin som finns.",
+      "choices": [],
+      "keywords": ["vaknar", "penna", "present", "magisk"]
+    }
+  ]
+}

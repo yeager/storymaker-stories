@@ -1,0 +1,51 @@
+{
+  "id": "skattjagarna",
+  "title": "De Modiga Skattjägarna",
+  "description": "Liam och Sara följer en gammal skattkarta och upptäcker att den största skatten är vänskap.",
+  "language": "sv",
+  "age_group": "8-10",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Liam och Sara hittar en gammal, gulnad karta i farfars vindsläda. Den visar vägen till en gömd skatt på ön mitt i sjön! 'Detta måste vara riktigt', säger Sara spännande och pekar på det mystiska X:et på kartan.",
+      "choices": [
+        {"text": "Ro ut till ön genast", "emoji": "🚣"},
+        {"text": "Packa utrustning först", "emoji": "🎒"},
+        {"text": "Berätta för vuxna om kartan", "emoji": "👨‍👩‍👧‍👦"}
+      ],
+      "keywords": ["karta", "skatt", "ö", "äventyr"]
+    },
+    {
+      "text": "Med ryggsäckar fulla av verktyg ror de ut till den mystiska ön. Kartan visar att de ska gå till den stora eken och räkna 20 steg åt norr. Men kompassen snurrar vilt och de blir vilse bland alla träd!",
+      "choices": [
+        {"text": "Följa solens riktning istället", "emoji": "☀️"},
+        {"text": "Klättra upp i träd för att se bättre", "emoji": "🌳"},
+        {"text": "Söka igenom hela ön systematiskt", "emoji": "🔍"}
+      ],
+      "keywords": ["ek", "kompass", "vilse", "träd"]
+    },
+    {
+      "text": "De hittar rätt ställe och börjar gräva. Efter djup grop efter djup grop hittar de... ingenting! Sara blir ledsen och vill ge upp, men Liam märker att kartan blir annorlunda när den blir blöt av deras svettdroppar. Nya markeringar dyker upp!",
+      "choices": [
+        {"text": "Blöta hela kartan med vatten", "emoji": "💧"},
+        {"text": "Värma kartan vid en eld", "emoji": "🔥"},
+        {"text": "Granska kartan i solljus", "emoji": "🔆"}
+      ],
+      "keywords": ["gräva", "grop", "ledsen", "hemlig"]
+    },
+    {
+      "text": "Den blöta kartan visar en hemlig grotta bakom vattenfallet! I grottan hittar de en gammal kista, men den är låst med tre hänglås. Varje lås har en gåta: 'Vad blir blötare ju mer det torkar?' Det första låset öppnas när Sara säger 'En handduk!'",
+      "choices": [
+        {"text": "Lösa nästa gåta tillsammans", "emoji": "🧩"},
+        {"text": "Leta efter nycklar i grottan", "emoji": "🔑"},
+        {"text": "Försöka bryta upp låsen", "emoji": "🔨"}
+      ],
+      "keywords": ["grotta", "vattenfall", "kista", "gåta"]
+    },
+    {
+      "text": "Efter att ha löst alla tre gåtor öppnar sig kistan och avslöjar... inte guld, utan gamla familjefotografier och kärleksbrev mellan Liams farfar och farmor! Den verkliga skatten var deras kärlek och äventyr tillsammans. Liam och Sara inser att deras vänskap och det roliga de haft är den bästa skatten av alla!",
+      "choices": [],
+      "keywords": ["fotografier", "kärlek", "farfar", "vänskap"]
+    }
+  ]
+}

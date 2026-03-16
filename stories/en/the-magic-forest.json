@@ -1,0 +1,42 @@
+{
+  "id": "the-magic-forest",
+  "title": "The Magic Forest",
+  "description": "Emma discovers a talking tree and befriends magical animals in an enchanted forest.",
+  "language": "en",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Emma was exploring the woods behind her grandmother's house when she heard a voice say, 'Welcome to the Magic Forest, little Emma!' She looked around but saw no one. Then she realized - the big oak tree was talking to her!",
+      "choices": [
+        {"text": "Talk to the oak tree", "emoji": "🌳"},
+        {"text": "Run home to grandma", "emoji": "🏃‍♀️"},
+        {"text": "Look for other talking trees", "emoji": "🔍"}
+      ],
+      "keywords": ["forest", "tree", "magic", "adventure"]
+    },
+    {
+      "text": "The oak tree told Emma that the forest was full of friendly animals with special powers. 'But beware,' warned the tree, 'the wicked fox Sly is trying to steal our magic!' Just then, a cute rabbit hopped forward. 'I'm Bounce and I can hop over treetops! Will you help us stop Sly?'",
+      "choices": [
+        {"text": "Help Bounce and the animals", "emoji": "🐰"},
+        {"text": "Ask what will happen", "emoji": "❓"},
+        {"text": "Say you're too small for adventures", "emoji": "😰"}
+      ],
+      "keywords": ["animals", "rabbit", "help", "fox"]
+    },
+    {
+      "text": "Together with all the forest animals, they surrounded the secret clearing where the magic moonstone glowed. Sly the fox was already there with a magical bag. But when he saw all the animals and Emma, he said surprisingly, 'I just wanted some magic so the animals would play with me too...' Emma understood that Sly had just been lonely.",
+      "choices": [
+        {"text": "Invite Sly to be everyone's friend", "emoji": "🤝"},
+        {"text": "Share moonstone magic with all animals", "emoji": "✨"},
+        {"text": "Organize a forest party for everyone", "emoji": "🎉"}
+      ],
+      "keywords": ["friendship", "loneliness", "share", "understand"]
+    },
+    {
+      "text": "The night ended with the best forest party ever! All animals danced in the moonlight and Sly became everyone's best friend. Emma learned that friendship is the strongest magic of all, and the forest whispered 'Thank you, little friend!' as she walked home.",
+      "choices": [],
+      "keywords": ["party", "friendship", "dance", "happiness"]
+    }
+  ]
+}

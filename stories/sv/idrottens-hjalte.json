@@ -1,0 +1,51 @@
+{
+  "id": "idrottens-hjalte",
+  "title": "Idrottens Hjälte",
+  "description": "Milo är sämst i klassen på idrott men hjälper sitt lag att vinna genom klokskap och laganda.",
+  "language": "sv",
+  "age_group": "8-10",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Milo är alltid sist när klassen springer och kan knappt kasta en boll rakt fram. När laget ska välja spelare för den stora fotbollsmatchen väljs han sist av alla. 'Jag önskar att jag var stark och snabb som de andra', tänker Milo ledset.",
+      "choices": [
+        {"text": "Träna extra hårt hemma", "emoji": "🏃‍♂️"},
+        {"text": "Studera fotbollstaktik istället", "emoji": "📖"},
+        {"text": "Be tränaren om råd", "emoji": "🗣️"}
+      ],
+      "keywords": ["fotboll", "lag", "träna", "ledsen"]
+    },
+    {
+      "text": "Milo bestämmer sig för att studera fotboll istället för att bara träna fysiskt. Han läser om taktik, studerar hur professionella spelare rör sig och lär sig alla regler. Under träningarna märker han mönster som andra missar och kan förutsäga vad motståndarna kommer att göra.",
+      "choices": [
+        {"text": "Dela sina observationer med laget", "emoji": "💡"},
+        {"text": "Berätta för tränaren vad han sett", "emoji": "👨‍🏫"},
+        {"text": "Hålla tyst och bara titta", "emoji": "🤐"}
+      ],
+      "keywords": ["taktik", "studera", "mönster", "observera"]
+    },
+    {
+      "text": "När Milo berättar sina observationer för tränaren blir denne imponerad. 'Du ser saker som jag missar!', säger tränaren. 'Vill du bli vår taktikanalytiker under matchen?' Milo får sitta bredvid tränaren och ge råd till laget under spelet.",
+      "choices": [
+        {"text": "Tacka ja direkt", "emoji": "🎉"},
+        {"text": "Fråga om han verkligen kan hjälpa", "emoji": "❓"},
+        {"text": "Be om att få testa under en träning först", "emoji": "🔄"}
+      ],
+      "keywords": ["tränare", "analytiker", "råd", "hjälpa"]
+    },
+    {
+      "text": "Under den stora matchen hjälper Milos råd laget att vända från 0-2 till 3-2! Han ser att motståndarnas försvarare alltid går åt vänster vid hörna, så han säger åt laget att sikta höger. Hans kloka observationer leder till alla tre målen!",
+      "choices": [
+        {"text": "Fira segern med hela laget", "emoji": "🏆"},
+        {"text": "Tacka alla för att de lyssnade", "emoji": "🙏"},
+        {"text": "Planera nästa matchs taktik", "emoji": "📋"}
+      ],
+      "keywords": ["match", "vinna", "observationer", "mål"]
+    },
+    {
+      "text": "Efter matchen lyfter hela laget Milo på sina axlar! Han kanske inte är snabbast eller starkast, men hans hjärna hjälpte dem vinna. Milo lär sig att alla har olika talanger och att det viktiga är att hitta sitt eget sätt att bidra till laget. Nu kallar alla honom 'Hjärntränaren'!",
+      "choices": [],
+      "keywords": ["lyfta", "hjärna", "talanger", "bidra"]
+    }
+  ]
+}

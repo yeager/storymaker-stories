@@ -1,0 +1,51 @@
+{
+  "id": "skogens-vaktare",
+  "title": "Skogens Väktare",
+  "description": "Noah blir vän med skogens djur och hjälper till att stoppa folk som kastar skräp i naturen.",
+  "language": "sv",
+  "age_group": "7-9",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Noah älskar att vandra i skogen och prata med djuren. En dag ser han en ledsen igelkott med en plastpåse fastnadd runt magen. 'Hjälp mig', säger igelkotten, 'människor kastar så mycket skräp att vi djur inte kan leva säkert längre!'",
+      "choices": [
+        {"text": "Hjälpa igelkotten genast", "emoji": "🦔"},
+        {"text": "Samla ihop allt skräp du kan hitta", "emoji": "🗑️"},
+        {"text": "Prata med andra djur om problemet", "emoji": "🐿️"}
+      ],
+      "keywords": ["igelkott", "skräp", "miljö", "hjälpa"]
+    },
+    {
+      "text": "Noah frigör igelkotten försiktigt och börjar plocka skräp. Snart kommer andra djur för att hjälpa - ekorrarna bär ner skräp från träden, björnarna rullar bort stora sopor och fåglarna pekar var det finns mer! Tillsammans städar de hela skogen.",
+      "choices": [
+        {"text": "Bygga skyltar om att inte skräpa", "emoji": "🪧"},
+        {"text": "Prata med människor som kommer till skogen", "emoji": "🗣️"},
+        {"text": "Organisera en stor städdag", "emoji": "🧹"}
+      ],
+      "keywords": ["tillsammans", "städa", "djur", "hjälpa"]
+    },
+    {
+      "text": "Noah och djuren gör vackra skyltar av naturmaterial med meddelanden som 'Skogen är vårt hem - håll den ren!' När besökare kommer och ser de pratande djuren och de vackra skyltarna slutar de kasta skräp och börjar till och med hjälpa till att städa.",
+      "choices": [
+        {"text": "Lära besökare om djurens liv", "emoji": "📚"},
+        {"text": "Starta en 'Vänner av skogen'-klubb", "emoji": "🤝"},
+        {"text": "Visa var man kan slänga skräp rätt", "emoji": "♻️"}
+      ],
+      "keywords": ["skyltar", "besökare", "städa", "hjälpa"]
+    },
+    {
+      "text": "Skogen blir ren och djuren mår bättre än på länge! Noah startar 'Skogens Vänner' där barn kommer för att lära sig om naturen och hjälpa till att ta hand om miljön. Till och med kommunen sätter upp riktiga soptunnor och återvinningsstationer!",
+      "choices": [
+        {"text": "Utvidga till andra skogar", "emoji": "🌲"},
+        {"text": "Lära barn att älska naturen", "emoji": "💚"},
+        {"text": "Fira med en stor skogspicknick", "emoji": "🧺"}
+      ],
+      "keywords": ["klubb", "miljö", "soptunnor", "återvinning"]
+    },
+    {
+      "text": "Ett år senare är skogen en av de renaste och vackraste i hela landet! Noah har blivit känd som 'Skogens Väktare' och djuren säger att de aldrig haft det så bra. Igelkotten som han räddade första dagen är nu hans bästa vän och hjälper till att välkomna nya besökare till den magiska skogen.",
+      "choices": [],
+      "keywords": ["väktare", "ren", "vacker", "vän"]
+    }
+  ]
+}

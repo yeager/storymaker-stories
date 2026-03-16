@@ -1,0 +1,13 @@
+{
+  "id": "kort-berattelse-19",
+  "title": "Den Lilla Äventyret 19",
+  "description": "En kort berättelse om vänskap och mod.",
+  "language": "sv",
+  "age_group": "6-8",
+  "author": "StoryMaker",
+  "chapters": [
+    {"text": "Detta är början på berättelse nummer 19. Huvudkaraktären upptäcker något spännande.", "choices": [{"text": "Fortsätt äventyret", "emoji": "⭐"}], "keywords": ["äventyr", "spännande"]},
+    {"text": "Äventyret utvecklas och huvudkaraktären lär sig något viktigt om vänskap.", "choices": [{"text": "Avsluta berättelsen", "emoji": "🏆"}], "keywords": ["utvecklas", "vänskap"]},
+    {"text": "Berättelsen slutar lyckligt med lärdomar om att vara snäll mot andra.", "choices": [], "keywords": ["lyckligt", "lärdomar", "snäll"]}
+  ]
+}

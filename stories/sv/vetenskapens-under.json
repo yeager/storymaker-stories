@@ -1,0 +1,51 @@
+{
+  "id": "vetenskapens-under",
+  "title": "Vetenskapens Under",
+  "description": "Emma bygger en uppfinning som kan förvandla sopor till energi och rädder sin skola från att stänga.",
+  "language": "sv",
+  "age_group": "10-12",
+  "author": "StoryMaker",
+  "chapters": [
+    {
+      "text": "Emma älskar att experimentera men hennes senaste uppfinning exploderade i köket. När hon hör att skolan ska stänga på grund av höga elräkningar får hon en genial idé. Tänk om hon kunde bygga en maskin som förvandlar skolans sopor till ren energi?",
+      "choices": [
+        {"text": "Börja bygga maskinen hemma", "emoji": "⚙️"},
+        {"text": "Prata med rektorn om idén", "emoji": "🏫"},
+        {"text": "Söka hjälp från vetenskapsläraren", "emoji": "👩‍🔬"}
+      ],
+      "keywords": ["vetenskap", "uppfinning", "energi", "skola"]
+    },
+    {
+      "text": "Med hjälp av vetenskapsläraren bygger Emma en prototyp. Den första testkörningen går fel och maskinen rök kommer ut överallt! Men Emma ger inte upp. Hon analyserar vad som gick fel och justerar formlerna.",
+      "choices": [
+        {"text": "Prova en ny design", "emoji": "🔧"},
+        {"text": "Testa med olika material", "emoji": "🧪"},
+        {"text": "Be klasskompisar om hjälp", "emoji": "👥"}
+      ],
+      "keywords": ["experimentera", "misslyckande", "analysera", "förbättra"]
+    },
+    {
+      "text": "Den andra versionen fungerar! Maskinen omvandlar fruktskräp till el som kan lysa en lampa i flera timmar. Emma visar för hela klassen och alla blir förtjusta. Nu behöver hon bara göra maskinen större för att klara all skolans sopor.",
+      "choices": [
+        {"text": "Bygga en större version", "emoji": "📏"},
+        {"text": "Demonstrera för hela skolan", "emoji": "🎭"},
+        {"text": "Beräkna hur mycket energi den kan skapa", "emoji": "📊"}
+      ],
+      "keywords": ["fungerar", "lampa", "större", "demonstrera"]
+    },
+    {
+      "text": "Den stora maskinen installeras i skolkällaren. Första dagen sparar den så mycket el att skolan inte bara kan hålla öppet - de kan till och med köpa nya böcker och datorer! Emma blir lokalhjälte och får besök från forskare som vill lära sig av hennes uppfinning.",
+      "choices": [
+        {"text": "Dela uppfinningen med andra skolor", "emoji": "🌍"},
+        {"text": "Forska vidare på nya uppfinningar", "emoji": "🔬"},
+        {"text": "Starta en uppfinnargrupp", "emoji": "💡"}
+      ],
+      "keywords": ["sparar", "hjälte", "forskare", "dela"]
+    },
+    {
+      "text": "Emma startar 'Unga Uppfinnare' där barn från hela staden kommer för att experimentera och skapa. Hennes maskin används nu på många skolor och hjälper miljön samtidigt som den ger ren energi. Emma har lärt sig att misslyckanden bara är steg på vägen till framgång!",
+      "choices": [],
+      "keywords": ["uppfinnare", "experimentera", "miljö", "framgång"]
+    }
+  ]
+}

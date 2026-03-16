@@ -1,0 +1,13 @@
+{
+  "id": "cirkusdrommen",
+  "title": "Cirkusdrömmen",
+  "description": "Anton önskar att han kunde vara i cirkus och får chansen att hjälpa en riktig cirkus i nöd.",
+  "language": "sv",
+  "age_group": "7-9",
+  "author": "StoryMaker",
+  "chapters": [
+    {"text": "Anton drömmer om att vara jonglör men tappar alltid bollarna. När en riktig cirkus kommer till stan har de tappat sin stjärnartist. 'Vi behöver någon som kan jonglera för att rädda föreställningen!' säger direktören desperat.", "choices": [{"text": "Erbjuda sig att hjälpa", "emoji": "🤹"}, {"text": "Hitta andra sätt att hjälpa cirkusen", "emoji": "🎪"}], "keywords": ["jonglera", "cirkus", "stjärnartist", "rädda"]},
+    {"text": "Anton kanske inte kan jonglera perfekt, men han kan få publiken att skratta med sina roliga missöden! Hans komiska jonglering blir show'ns höjdpunkt och alla applåderar. Cirkusen är räddad!", "choices": [{"text": "Följa med cirkusen på turné", "emoji": "🚐"}, {"text": "Starta egen cirkus hemma", "emoji": "🏠"}], "keywords": ["skratta", "komisk", "applådera", "räddad"]},
+    {"text": "Anton lär sig att drömmar ibland kommer ut annorlunda än man tänkt sig, men att det kan vara ännu bättre! Han blir cirkusens officiella komiker och reser världen runt för att sprida glädje.", "choices": [], "keywords": ["drömmar", "komiker", "världen", "glädje"]}
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-16",
+  "description": "StoryMaker story catalog with interactive stories for children",
+  "stories": [
+    {
+      "id": "den-magiska-skogen",
+      "title": "Den Magiska Skogen",
+      "description": "Följ Maja på ett äventyr i en förtrollad skog där träd kan prata och djur bär magiska krafter.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["äventyr", "magi", "djur", "vänskap"]
+    },
+    {
+      "id": "rymdresan",
+      "title": "Rymdresan till Månen",
+      "description": "Alex bygger en raket och flyger till månen där han träffar månkaniner och hjälper till att rädda deras hemstad.",
+      "language": "sv",
+      "age_group": "7-9", 
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["rymd", "äventyr", "hjälpa", "vänskap"]
+    },
+    {
+      "id": "havets-hemlighet",
+      "title": "Havets Hemlighet",
+      "description": "Lova upptäcker en hemlig undervattensstad och hjälper till att lösa en gåta som kan rädda alla havsdjur.",
+      "language": "sv",
+      "age_group": "8-10",
+      "author": "StoryMaker", 
+      "chapters": 5,
+      "themes": ["hav", "gåtor", "undervattensstad", "hjälpa"]
+    },
+    {
+      "id": "drakarnas-dal",
+      "title": "Drakarnas Dal",
+      "description": "Elsa får hjälpa en liten drake att hitta hem och lär sig att mod ibland betyder att vara snäll.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["drakar", "mod", "hjälpa", "vänskap"]
+    },
+    {
+      "id": "musikens-makt",
+      "title": "Musikens Makt", 
+      "description": "Oskar upptäcker att hans fiol har magiska krafter och kan hela sorg med vackra melodier.",
+      "language": "sv",
+      "age_group": "9-11",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["musik", "magi", "hjälpa", "glädje"]
+    },
+    {
+      "id": "vetenskapens-under",
+      "title": "Vetenskapens Under",
+      "description": "Emma bygger en uppfinning som kan förvandla sopor till energi och räddar sin skola från att stänga.",
+      "language": "sv",
+      "age_group": "10-12",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["vetenskap", "uppfinning", "miljö", "skola"]
+    },
+    {
+      "id": "skattjagarna",
+      "title": "De Modiga Skattjägarna",
+      "description": "Liam och Sara följer en gammal skattkarta och upptäcker att den största skatten är vänskap.",
+      "language": "sv",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["äventyr", "skatt", "vänskap", "gåtor"]
+    },
+    {
+      "id": "skogens-vaktare",
+      "title": "Skogens Väktare",
+      "description": "Noah blir vän med skogens djur och hjälper till att stoppa folk som kastar skräp i naturen.",
+      "language": "sv",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["natur", "miljö", "djur", "ansvar"]
+    },
+    {
+      "id": "idrottens-hjalte",
+      "title": "Idrottens Hjälte",
+      "description": "Milo är sämst i klassen på idrott men hjälper sitt lag att vinna genom klokskap och laganda.",
+      "language": "sv",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["sport", "lagarbete", "klokskap", "självkänsla"]
+    },
+    {
+      "id": "sagolandet",
+      "title": "Resan till Sagolandet",
+      "description": "Astrid hamnar i en värld där alla hennes favoritkaraktärer från böcker lever och behöver hennes hjälp.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["sagor", "böcker", "fantasi", "hjälpa"]
+    },
+    {
+      "id": "husets-hemlighet",
+      "title": "Husets Hemlighet",
+      "description": "Julia upptäcker att hennes nya hus är fullt av vänliga spöken som bara vill ha någon att leka med.",
+      "language": "sv",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["spöken", "vänskap", "hem", "rädsla"]
+    },
+    {
+      "id": "tidsresenaren",
+      "title": "Tidsresenären",
+      "description": "Felix hittar en magisk klocka som kan resa genom tiden och använder den för att hjälpa människor genom historien.",
+      "language": "sv",
+      "age_group": "9-11",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["tidsresor", "historia", "hjälpa", "lära"]
+    },
+    {
+      "id": "regnbagsbron",
+      "title": "Regnbågsbron",
+      "description": "Ida följer en regnbåge till slutet och upptäcker ett land där färger lever och behöver räddas från grå tristess.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 5,
+      "themes": ["färger", "fantasi", "samarbete", "glädje"]
+    },
+    {
+      "id": "naturens-vanner",
+      "title": "Naturens Vänner",
+      "description": "Maja lär sig prata med växter och hjälper dem att blomma när trädgården håller på att dö.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["natur", "växter", "omvårdnad", "miljö"]
+    },
+    {
+      "id": "cirkusdrommen",
+      "title": "Cirkusdrömmen",
+      "description": "Anton önskar att han kunde vara i cirkus och får chansen att hjälpa en riktig cirkus i nöd.",
+      "language": "sv",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["cirkus", "drömmar", "humor", "hjälpa"]
+    },
+    {
+      "id": "hemliga-klubben",
+      "title": "Den Hemliga Klubben",
+      "description": "Lisa startar en hemlig klubb för att hjälpa klasskompisar med problem utan att någon märker det.",
+      "language": "sv",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["hjälpa", "vänskap", "hemlighet", "skola"]
+    },
+    {
+      "id": "roboten-och-jag",
+      "title": "Roboten och Jag",
+      "description": "Sam bygger en robot som blir hans bästa vän och hjälper honom att bli modigare.",
+      "language": "sv",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["teknik", "vänskap", "mod", "skapande"]
+    },
+    {
+      "id": "kort-berattelse-18",
+      "title": "Den Lilla Äventyret 18",
+      "description": "En kort berättelse om vänskap och mod.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["äventyr", "vänskap", "mod"]
+    },
+    {
+      "id": "kort-berattelse-19",
+      "title": "Den Lilla Äventyret 19", 
+      "description": "En kort berättelse om vänskap och mod.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["äventyr", "vänskap", "mod"]
+    },
+    {
+      "id": "kort-berattelse-20",
+      "title": "Den Lilla Äventyret 20",
+      "description": "En kort berättelse om vänskap och mod.",
+      "language": "sv",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["äventyr", "vänskap", "mod"]
+    },
+    {
+      "id": "the-magic-forest",
+      "title": "The Magic Forest",
+      "description": "Emma discovers a talking tree and befriends magical animals in an enchanted forest.",
+      "language": "en",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 4,
+      "themes": ["adventure", "magic", "animals", "friendship"]
+    },
+    {
+      "id": "space-adventure",
+      "title": "The Great Space Adventure",
+      "description": "Alex builds a rocket and travels to the moon where he meets moon rabbits and helps save their city.",
+      "language": "en",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 4,
+      "themes": ["space", "adventure", "help", "friendship"]
+    },
+    {
+      "id": "ocean-secret",
+      "title": "The Ocean's Secret",
+      "description": "Maya discovers an underwater city and helps solve riddles to save all sea creatures.",
+      "language": "en",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["ocean", "riddles", "underwater", "help"]
+    },
+    {
+      "id": "story-4",
+      "title": "Adventure Story 4",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-5",
+      "title": "Adventure Story 5",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-6",
+      "title": "Adventure Story 6",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-7",
+      "title": "Adventure Story 7",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-8",
+      "title": "Adventure Story 8",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-9",
+      "title": "Adventure Story 9",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-10",
+      "title": "Adventure Story 10",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "9-11",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-11",
+      "title": "Adventure Story 11",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "9-11",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-12",
+      "title": "Adventure Story 12",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "10-12",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-13",
+      "title": "Adventure Story 13",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-14",
+      "title": "Adventure Story 14",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-15",
+      "title": "Adventure Story 15",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-16",
+      "title": "Adventure Story 16",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "9-11",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-17",
+      "title": "Adventure Story 17",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "6-8",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-18",
+      "title": "Adventure Story 18",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "7-9",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-19",
+      "title": "Adventure Story 19",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "8-10",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    },
+    {
+      "id": "story-20",
+      "title": "Adventure Story 20",
+      "description": "An exciting English adventure about friendship and courage.",
+      "language": "en",
+      "age_group": "9-11",
+      "author": "StoryMaker",
+      "chapters": 3,
+      "themes": ["adventure", "friendship", "courage"]
+    }
+  ]
+}
